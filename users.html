@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users List</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/users.css">
+</head>
+
+<body>
+    <div class="modal">
+        <div class="modal__content">
+            <form class="form">
+                <h2 class="modal__title">Edit User</h2>
+
+                <input type="text" class="modal__username" placeholder="Username">
+                <input type="text" class="modal__password" placeholder="Password">
+                <input type="text" class="modal__role" placeholder="Role">
+
+                <button class="model__confirm" type="submit">Save</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <h1><i class="bi bi-people-fill"></i> Users List</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Password</th>
+                    <th>Role</th>
+                    <th>Functions</th>
+                </tr>
+            </thead>
+
+            <tbody class="tbody">
+                <!-- JS orqali userlar chiqadi -->
+                <tr>
+                    <!-- <td>1</td>
+                    <td>admin</td>
+                    <td>******</td>
+                    <td>Admin</td>
+                    <td>
+                        <button class="btn edit"><i class="bi bi-pencil-square"></i></button>
+                        <button class="btn delete"><i class="bi bi-trash"></i></button>
+                    </td> -->
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./js/users.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "username": "yes",
+      "password": "world",
+      "role": "user",
+      "id": "TTLIpNikbKQ"
+    },
+    {
+      "username": "hello",
+      "password": "w",
+      "role": "w",
+      "id": "q5QZw0vX0HQ"
+    },
+    {
+      "username": "hello",
+      "password": "w",
+      "role": "w",
+      "id": "WUW68c2QR1c"
+    }
+  ],
+  "cars": [
+    {
+      "name": "BMW M8",
+      "power": 6000,
+      "id": "b22b"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
